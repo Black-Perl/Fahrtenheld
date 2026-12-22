@@ -1,6 +1,7 @@
 Datenschutzerklärung:
-https://github.com/Black-Perl/Fahrtenheld/tree/main/docs/fahrtenheld_datenschutzerklaerung.md
+https://github.com/Black-Perl/Fahrtenheld/blob/main/docs/fahrtenheld-datenschutzerkl%C3%A4rung.md
 als PDF:
+https://github.com/Black-Perl/Fahrtenheld/blob/main/docs/fahrtenheld-datenschutzerkl%C3%A4rung.pdf
 
 
 Handbuch auf deutsch:
