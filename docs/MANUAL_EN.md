@@ -12,10 +12,10 @@ Before first use – please read
 
 
 
-[!WARNING]
-Important note on trip recording
-
-The safest way to record trips is a manual start and a manual stop. However, as soon as the app is running (even in the background), automatic trip detection works as well. If the app is not stopped in the background, bus rides and rides as a passenger would also be recorded as trips automatically.
+>[!WARNING]
+>Important note on trip recording
+>
+>The safest way to record trips is a manual start and a manual stop. However, as soon as the app is running (even in the background), automatic trip detection works as well. If the app is not stopped in the background, bus rides and rides as a passenger would also be recorded as trips automatically.
 
 Recommendation: keep automatic detection running only while you are driving your company car or your own vehicle. As a passenger, in a carpool or on public transport, stop the recording beforehand, or void the accidentally recorded trip afterwards in the editor (see section "Voiding trips"). The same note appears as a dialog when the app starts; there you can switch it on or off with the checkbox "Show at start". Once switched off, it only reappears once after each new app version has been installed.
 
